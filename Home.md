@@ -1,1 +1,1 @@
-# ****Welcome to Attendy Wiki!!
+# Welcome to Attendy Wiki!!
