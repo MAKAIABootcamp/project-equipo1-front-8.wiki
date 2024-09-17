@@ -23,9 +23,6 @@ Se realizaron entrevistas a los administradores de las microempresas de domicili
 
 El problema principal se evidenció de parte de nosotros como habitantes de municipios turisticos (Socorro y Chinácota), la dificultad para acceder a un servicio de domicilio pues existen microempresas dedicadas a prestar el servicio pero no son muy conocidas, al indagar con sus administradores se evidenció que efectivamente las microempresas en cuestión no cuentan con un amplio conocimiento por parte de los clientes potenciales lo que limita la cantidad de trabajo disponible, es por ello que nos enfocaremos en crear un aplicativo web que le permita a las empresas dar a conocer sus servicios como a los clientes acceder a dichos servicios de manera rápida y efectiva.
 
-
-# Oportunidades y hallazgos clave
-
 # Documento con de todas las ideas generadas durante la sesión de ideación, sin filtrar: 
 * Permitir el registro de las micro-empresas para que éstas den a conocer sus servicios
 * Implementación de un sistema de geolocalización
