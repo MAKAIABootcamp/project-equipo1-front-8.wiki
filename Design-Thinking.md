@@ -26,3 +26,17 @@ El problema principal se evidenció de parte de nosotros como habitantes de muni
 
 # Oportunidades y hallazgos clave
 
+# Documento con de todas las ideas generadas durante la sesión de ideación, sin filtrar: 
+* Permitir el registro de las micro-empresas para que éstas den a conocer sus servicios
+* Implementación de un sistema de geolocalización
+* Implementar método de pago de los servicios de domicilio
+* Implementar un botón de whatsapp para contacto directo del cliente con la empresa
+* Implementación de registro obligatorio de cualquiera de las partes
+* Manejo del estado del pedido con tres estados: Confirmado, En camino, entregado
+
+# Documento con las ideas más prometedoras y relevantes para 
+abordar el problema definido en la sesión anterior y que resuelven el 
+problema de nuestro usuario y que cumplen con los requisitos para 
+ser desarrolladas en el proyecto integrador: 
+
+La página web permitirá el registro tanto de empresas como de personas: las empresas crearán un perfil con su logo y los servicios que ofrecen, horarios de atención etc, y las personas se registrarán obligatoriamente para poder acceder a la escogencia de la empresa de su preferencia con la cuál realizará la solicitud de su domicilio, dicha solicitud se hará mediante un formulario que solicita dirección, numero de celular y datos relevantes con respecto al servicio de domicilio. El administrador de la microempresa tendrá desde el perfil de empresa el panel de administrador que le permitirá realizar la gestión de los pedidos, ésto significa visualizarlos con número de pedido, fecha, nombre de usuario, dirección y celular y adicional un menú desplegable que le facilitará la actualización de los estados del pedido que el cliente visualizará desde la vista de su propio pedido.
