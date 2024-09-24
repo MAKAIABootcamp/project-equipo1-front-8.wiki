@@ -1,5 +1,9 @@
 # Welcome to the Attendy Wiki!!
-![Logo-Attendy](https://github.com/user-attachments/assets/3832fb4b-f4c1-4593-b8d7-4dfa3096f50b)
+
+<p align="center">
+  <img src="https://github.com/user-attachments/assets/3832fb4b-f4c1-4593-b8d7-4dfa3096f50b" />
+</p>
+
 
 
 La página web _Attendy _permitirá el registro tanto de empresas como de personas: las empresas crearán un perfil con su logo y los servicios que ofrecen, horarios de atención etc, y las personas se registrarán obligatoriamente para poder acceder a la escogencia de la empresa de su preferencia con la cuál realizará la solicitud de su domicilio, dicha solicitud se hará mediante un formulario que solicita dirección, numero de celular y datos relevantes con respecto al servicio de domicilio. El administrador de la microempresa tendrá desde el perfil de empresa el panel de administrador que le permitirá realizar la gestión de los pedidos, ésto significa visualizarlos con número de pedido, fecha, nombre de usuario, dirección y celular y adicional un menú desplegable que le facilitará la actualización de los estados del pedido que el cliente visualizará desde la vista de su propio pedido.
