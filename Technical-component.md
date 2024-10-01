@@ -22,5 +22,16 @@ número celular (Envío de SMS con código de verificación)
 <img src="https://github.com/user-attachments/assets/434cf4ba-25ff-4570-8b8b-c7e707fb1383" width="75" height="75" >
 <img src="https://github.com/user-attachments/assets/4700a0b6-775f-4f62-96ea-21d2a8e774df" width="75" height="75" >
 
+# Listado de features
+
+1. Registro de personas
+  * Búsqueda de empresas registradas en la aplicación
+  * Solicitud de servicio de domicilio
+  * Visualización del pedido y estado del pedido
+
+2. Registro de empresas
+  * Visualización de los pedidos
+  * Cambio de estados de los pedidos
+
 
 
