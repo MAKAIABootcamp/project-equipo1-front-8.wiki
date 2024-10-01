@@ -6,10 +6,10 @@ https://www.figma.com/design/sWppt2nrOq1AXbnk5PqbuH/Attendy?node-id=0-1&node-typ
 
 # Proyecto configurado con Firebase 
 
+https://console.firebase.google.com/project/attendy-6be48/overview?hl=es-419
 
 # Implementación de control de acceso (o autenticación) de usuarios: 
-Registro e inicio de sesión con email/contraseña, cuenta de Google y 
-número celular (Envío de SMS con código de verificación)
+Registro e inicio de sesión con email/contraseña y cuenta de Google
 
 # Tecnologías utilizadas
 <img src="https://github.com/user-attachments/assets/ce421e94-841a-4e9c-b0de-e272e30faef3" width="75" height="75">
