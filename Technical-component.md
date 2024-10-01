@@ -25,13 +25,13 @@ número celular (Envío de SMS con código de verificación)
 # Listado de features
 
 1. Registro de personas
-  * Búsqueda de empresas registradas en la aplicación
-  * Solicitud de servicio de domicilio
-  * Visualización del pedido y estado del pedido
+* Búsqueda de empresas registradas en la aplicación
+* Visualización de la información de cada empresa (descripción, dirección, horarios etc).
+* Solicitud de servicio de domicilio
+* Visualización del pedido y estado del pedido
 
 2. Registro de empresas
-  * Visualización de los pedidos
-  * Cambio de estados de los pedidos
+* Visualización de los pedidos * Cambio de estados de los pedidos
 
 
 
