@@ -1,8 +1,11 @@
 # Welcome to the Attendy Wiki!!
 
 <p align="center">
-  <img src="https://github.com/user-attachments/assets/3832fb4b-f4c1-4593-b8d7-4dfa3096f50b" />
+  <img src="https://github.com/user-attachments/assets/f06749b3-8536-4a13-9715-21ad9ce3e40d" />
+
 </p>
+
+
 
 
 
